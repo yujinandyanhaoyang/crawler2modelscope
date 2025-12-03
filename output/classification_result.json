@@ -1,0 +1,426 @@
+{
+  "classification_time": "2025-12-03T14:51:09.979729",
+  "total_count": 24,
+  "category_counts": {
+    "模型使用": 10,
+    "项目指导": 4,
+    "平台功能": 9,
+    "技术问题": 1
+  },
+  "categories_definition": {
+    "模型使用": "模型选择、参数配置、使用方法等",
+    "技术问题": "代码调试、环境配置、性能优化等",
+    "平台功能": "社区功能、工具使用、资源获取等",
+    "项目指导": "开发建议、最佳实践、案例推荐等"
+  },
+  "articles": [
+    {
+      "filepath": "output\\markdown\\1409_1. 免费 API 调用.md",
+      "filename": "1409_1. 免费 API 调用.md",
+      "title": "1. 免费 API 调用",
+      "article_id": "1409",
+      "author": "魔搭社区",
+      "date": "2025-10-30",
+      "url": "https://modelscope.cn/learn/1409",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 47.0,
+        "技术问题": 21.0,
+        "平台功能": 41.0,
+        "项目指导": 4.0
+      },
+      "confidence": 47.0
+    },
+    {
+      "filepath": "output\\markdown\\1582_导论：AIGC课程导论.md",
+      "filename": "1582_导论：AIGC课程导论.md",
+      "title": "导论：AIGC课程导论",
+      "article_id": "1582",
+      "author": "魔搭社区",
+      "date": "2025-09-05",
+      "url": "https://modelscope.cn/learn/1582",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 31.0,
+        "技术问题": 3.0,
+        "平台功能": 20.0,
+        "项目指导": 16.0
+      },
+      "confidence": 31.0
+    },
+    {
+      "filepath": "output\\markdown\\1926_云栖大会上，魔搭社区和Datawhale联合发布！.md",
+      "filename": "1926_云栖大会上，魔搭社区和Datawhale联合发布！.md",
+      "title": "云栖大会上，魔搭社区和Datawhale联合发布！",
+      "article_id": "1926",
+      "author": "魔搭社区",
+      "date": "2025-09-30",
+      "url": "https://modelscope.cn/learn/1926",
+      "category": "项目指导",
+      "scores": {
+        "模型使用": 7.0,
+        "技术问题": 2.0,
+        "平台功能": 26.0,
+        "项目指导": 27.0
+      },
+      "confidence": 27.0
+    },
+    {
+      "filepath": "output\\markdown\\1972_全网寻！魔搭社区×小红书科技「模法师创造营」等你加入！.md",
+      "filename": "1972_全网寻！魔搭社区×小红书科技「模法师创造营」等你加入！.md",
+      "title": "全网寻！魔搭社区×小红书科技「模法师创造营」等你加入！",
+      "article_id": "1972",
+      "author": "魔搭社区",
+      "date": "2025-09-25",
+      "url": "https://modelscope.cn/learn/1972",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 3.0,
+        "技术问题": 1.0,
+        "平台功能": 12.0,
+        "项目指导": 3.0
+      },
+      "confidence": 12.0
+    },
+    {
+      "filepath": "output\\markdown\\2049_总奖金20万元！AI+互动游戏挑战赛报名进行中.md",
+      "filename": "2049_总奖金20万元！AI+互动游戏挑战赛报名进行中.md",
+      "title": "总奖金20万元！AI+互动游戏挑战赛报名进行中",
+      "article_id": "2049",
+      "author": "魔搭社区",
+      "date": "2025-12-01",
+      "url": "https://modelscope.cn/learn/2049",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 6.0,
+        "技术问题": 0.0,
+        "平台功能": 7.0,
+        "项目指导": 7.0
+      },
+      "confidence": 7.0
+    },
+    {
+      "filepath": "output\\markdown\\2433_总奖金20万！智能 Agent 创新大赛等你挑战Agent技术天花板.md",
+      "filename": "2433_总奖金20万！智能 Agent 创新大赛等你挑战Agent技术天花板.md",
+      "title": "总奖金20万！智能 Agent 创新大赛等你挑战Agent技术天花板",
+      "article_id": "2433",
+      "author": "魔搭社区",
+      "date": "2025-10-30",
+      "url": "https://modelscope.cn/learn/2433",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 5.0,
+        "技术问题": 1.0,
+        "平台功能": 6.0,
+        "项目指导": 4.0
+      },
+      "confidence": 6.0
+    },
+    {
+      "filepath": "output\\markdown\\2555_招人啦！魔搭社区技术&开发者运营实习生招聘启动.md",
+      "filename": "2555_招人啦！魔搭社区技术&开发者运营实习生招聘启动.md",
+      "title": "招人啦！魔搭社区技术&开发者运营实习生招聘启动",
+      "article_id": "2555",
+      "author": "魔搭社区",
+      "date": "2025-11-27",
+      "url": "https://modelscope.cn/learn/2555",
+      "category": "项目指导",
+      "scores": {
+        "模型使用": 5.0,
+        "技术问题": 0.0,
+        "平台功能": 20.0,
+        "项目指导": 22.0
+      },
+      "confidence": 22.0
+    },
+    {
+      "filepath": "output\\markdown\\2752_01模型架构：可提示概念分割.md",
+      "filename": "2752_01模型架构：可提示概念分割.md",
+      "title": "01模型架构：可提示概念分割",
+      "article_id": "2752",
+      "author": "魔搭社区",
+      "date": "2025-11-21",
+      "url": "https://modelscope.cn/learn/2752",
+      "category": "技术问题",
+      "scores": {
+        "模型使用": 26.0,
+        "技术问题": 37.0,
+        "平台功能": 21.0,
+        "项目指导": 23.0
+      },
+      "confidence": 37.0
+    },
+    {
+      "filepath": "output\\markdown\\2802_生成视频亮点.md",
+      "filename": "2802_生成视频亮点.md",
+      "title": "生成视频亮点",
+      "article_id": "2802",
+      "author": "魔搭社区",
+      "date": "2025-11-24",
+      "url": "https://modelscope.cn/learn/2802",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 48.0,
+        "技术问题": 17.0,
+        "平台功能": 15.0,
+        "项目指导": 13.0
+      },
+      "confidence": 48.0
+    },
+    {
+      "filepath": "output\\markdown\\2804_01🌱 为何需要“自我进化”？.md",
+      "filename": "2804_01🌱 为何需要“自我进化”？.md",
+      "title": "01🌱 为何需要“自我进化”？",
+      "article_id": "2804",
+      "author": "魔搭社区",
+      "date": "2025-11-24",
+      "url": "https://modelscope.cn/learn/2804",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 36.0,
+        "技术问题": 36.0,
+        "平台功能": 18.0,
+        "项目指导": 16.0
+      },
+      "confidence": 36.0
+    },
+    {
+      "filepath": "output\\markdown\\2805_决赛入围名单来了！800位开发者用AI「小有可为」.md",
+      "filename": "2805_决赛入围名单来了！800位开发者用AI「小有可为」.md",
+      "title": "决赛入围名单来了！800位开发者用AI「小有可为」",
+      "article_id": "2805",
+      "author": "魔搭社区",
+      "date": "2025-11-24",
+      "url": "https://modelscope.cn/learn/2805",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 5.0,
+        "技术问题": 0.0,
+        "平台功能": 11.0,
+        "项目指导": 4.0
+      },
+      "confidence": 11.0
+    },
+    {
+      "filepath": "output\\markdown\\2807_魔搭社区模型速递（11.15-11.21）.md",
+      "filename": "2807_魔搭社区模型速递（11.15-11.21）.md",
+      "title": "魔搭社区模型速递（11.15-11.21）",
+      "article_id": "2807",
+      "author": "魔搭社区",
+      "date": "2025-11-24",
+      "url": "https://modelscope.cn/learn/2807",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 43.0,
+        "技术问题": 11.0,
+        "平台功能": 43.0,
+        "项目指导": 22.0
+      },
+      "confidence": 43.0
+    },
+    {
+      "filepath": "output\\markdown\\2826_🔥 从“文字墙”到“交互网页”，体验升级.md",
+      "filename": "2826_🔥 从“文字墙”到“交互网页”，体验升级.md",
+      "title": "🔥 从“文字墙”到“交互网页”，体验升级",
+      "article_id": "2826",
+      "author": "魔搭社区",
+      "date": "2025-11-25",
+      "url": "https://modelscope.cn/learn/2826",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 20.0,
+        "技术问题": 5.0,
+        "平台功能": 25.0,
+        "项目指导": 14.0
+      },
+      "confidence": 25.0
+    },
+    {
+      "filepath": "output\\markdown\\2832_一、竞赛核心信息.md",
+      "filename": "2832_一、竞赛核心信息.md",
+      "title": "一、竞赛核心信息",
+      "article_id": "2832",
+      "author": "魔搭社区",
+      "date": "2025-11-26",
+      "url": "https://modelscope.cn/learn/2832",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 12.0,
+        "技术问题": 14.0,
+        "平台功能": 33.0,
+        "项目指导": 26.0
+      },
+      "confidence": 33.0
+    },
+    {
+      "filepath": "output\\markdown\\2841_和 AI 一起做个好玩的东西：给创造者的编程入门指南.md",
+      "filename": "2841_和 AI 一起做个好玩的东西：给创造者的编程入门指南.md",
+      "title": "和 AI 一起做个好玩的东西：给创造者的编程入门指南",
+      "article_id": "2841",
+      "author": "魔搭社区",
+      "date": "2025-12-02",
+      "url": "https://modelscope.cn/learn/2841",
+      "category": "项目指导",
+      "scores": {
+        "模型使用": 28.0,
+        "技术问题": 7.0,
+        "平台功能": 21.0,
+        "项目指导": 34.0
+      },
+      "confidence": 34.0
+    },
+    {
+      "filepath": "output\\markdown\\2844_📮 欢迎来到研习社课程中心！.md",
+      "filename": "2844_📮 欢迎来到研习社课程中心！.md",
+      "title": "📮 欢迎来到研习社课程中心！",
+      "article_id": "2844",
+      "author": "魔搭社区",
+      "date": "2025-11-27",
+      "url": "https://modelscope.cn/learn/2844",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 5.0,
+        "技术问题": 0.0,
+        "平台功能": 14.0,
+        "项目指导": 10.0
+      },
+      "confidence": 14.0
+    },
+    {
+      "filepath": "output\\markdown\\2845_混元OCR模型宣布开源，参数仅1B，多项核心能力SOTA.md",
+      "filename": "2845_混元OCR模型宣布开源，参数仅1B，多项核心能力SOTA.md",
+      "title": "混元OCR模型宣布开源，参数仅1B，多项核心能力SOTA",
+      "article_id": "2845",
+      "author": "魔搭社区",
+      "date": "2025-11-26",
+      "url": "https://modelscope.cn/learn/2845",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 26.0,
+        "技术问题": 2.0,
+        "平台功能": 18.0,
+        "项目指导": 6.0
+      },
+      "confidence": 26.0
+    },
+    {
+      "filepath": "output\\markdown\\2862_11月22日魔搭社区开发者嘉年华全回顾.md",
+      "filename": "2862_11月22日魔搭社区开发者嘉年华全回顾.md",
+      "title": "11月22日魔搭社区开发者嘉年华全回顾",
+      "article_id": "2862",
+      "author": "魔搭社区",
+      "date": "2025-12-02",
+      "url": "https://modelscope.cn/learn/2862",
+      "category": "项目指导",
+      "scores": {
+        "模型使用": 36.0,
+        "技术问题": 13.0,
+        "平台功能": 44.0,
+        "项目指导": 50.0
+      },
+      "confidence": 50.0
+    },
+    {
+      "filepath": "output\\markdown\\2865_国地标准共建，引领数据协同新生态.md",
+      "filename": "2865_国地标准共建，引领数据协同新生态.md",
+      "title": "国地标准共建，引领数据协同新生态",
+      "article_id": "2865",
+      "author": "魔搭社区",
+      "date": "2025-11-26",
+      "url": "https://modelscope.cn/learn/2865",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 16.0,
+        "技术问题": 6.0,
+        "平台功能": 35.0,
+        "项目指导": 12.0
+      },
+      "confidence": 35.0
+    },
+    {
+      "filepath": "output\\markdown\\2879_邀请函｜一场属于Vibe Coding的新创业者们的全景大会.md",
+      "filename": "2879_邀请函｜一场属于Vibe Coding的新创业者们的全景大会.md",
+      "title": "邀请函｜一场属于Vibe Coding的新创业者们的全景大会",
+      "article_id": "2879",
+      "author": "魔搭社区",
+      "date": "2025-11-28",
+      "url": "https://modelscope.cn/learn/2879",
+      "category": "平台功能",
+      "scores": {
+        "模型使用": 2.0,
+        "技术问题": 2.0,
+        "平台功能": 8.0,
+        "项目指导": 0.0
+      },
+      "confidence": 8.0
+    },
+    {
+      "filepath": "output\\markdown\\2914_01什么是 Z-Image？.md",
+      "filename": "2914_01什么是 Z-Image？.md",
+      "title": "01什么是 Z-Image？",
+      "article_id": "2914",
+      "author": "魔搭社区",
+      "date": "2025-12-01",
+      "url": "https://modelscope.cn/learn/2914",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 47.0,
+        "技术问题": 19.0,
+        "平台功能": 38.0,
+        "项目指导": 11.0
+      },
+      "confidence": 47.0
+    },
+    {
+      "filepath": "output\\markdown\\2916_01模型推荐.md",
+      "filename": "2916_01模型推荐.md",
+      "title": "01模型推荐",
+      "article_id": "2916",
+      "author": "魔搭社区",
+      "date": "2025-12-01",
+      "url": "https://modelscope.cn/learn/2916",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 78.0,
+        "技术问题": 25.0,
+        "平台功能": 47.0,
+        "项目指导": 13.0
+      },
+      "confidence": 78.0
+    },
+    {
+      "filepath": "output\\markdown\\2918_FLUX.2能干什么？.md",
+      "filename": "2918_FLUX.2能干什么？.md",
+      "title": "FLUX.2能干什么？",
+      "article_id": "2918",
+      "author": "魔搭社区",
+      "date": "2025-12-01",
+      "url": "https://modelscope.cn/learn/2918",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 45.0,
+        "技术问题": 18.0,
+        "平台功能": 17.0,
+        "项目指导": 3.0
+      },
+      "confidence": 45.0
+    },
+    {
+      "filepath": "output\\markdown\\2933_推理能力全球领先.md",
+      "filename": "2933_推理能力全球领先.md",
+      "title": "推理能力全球领先",
+      "article_id": "2933",
+      "author": "魔搭社区",
+      "date": "2025-12-02",
+      "url": "https://modelscope.cn/learn/2933",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 34.0,
+        "技术问题": 10.0,
+        "平台功能": 20.0,
+        "项目指导": 9.0
+      },
+      "confidence": 34.0
+    }
+  ]
+}
