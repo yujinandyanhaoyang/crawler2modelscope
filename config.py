@@ -30,7 +30,7 @@ OUTPUT_CSV = "articles.csv"
 
 # ==================== 增量爬取配置 ====================
 # 单次最大爬取文章数（防止过度下载）
-MAX_ARTICLES_PER_RUN = 100
+MAX_ARTICLES_PER_RUN = 5
 
 # 爬取历史记录文件
 CRAWL_HISTORY_FILE = "crawl_history.json"

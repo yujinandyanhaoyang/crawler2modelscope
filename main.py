@@ -97,12 +97,17 @@ async def run_full_pipeline(
             crawler = ModelScopeCrawler(headless=headless)
             
             try:
-                # 列表阶段也限制数量，避免无限滚动加载
-                # 但需要多获取一些，因为后面会过滤
-                list_limit = max_articles * 3 if max_articles else 200
+                # 根据需要的文章数估算页数
+                # 每页约20篇文章，多爬几页确保有足够的新文章
+                if max_articles:
+                    estimated_pages = (max_articles // 15) + 3
+                else:
+                    estimated_pages = 10
+                
                 articles = await crawler.crawl_all_articles(
                     fetch_details=False,
-                    max_articles=list_limit,
+                    max_articles=None,  # 列表阶段不限制，在详情阶段过滤
+                    max_pages=estimated_pages,
                 )
                 
                 if articles:

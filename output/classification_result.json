@@ -1,11 +1,10 @@
 {
-  "classification_time": "2025-12-03T14:51:09.979729",
-  "total_count": 24,
+  "classification_time": "2025-12-03T15:41:09.047977",
+  "total_count": 15,
   "category_counts": {
-    "模型使用": 10,
+    "模型使用": 6,
     "项目指导": 4,
-    "平台功能": 9,
-    "技术问题": 1
+    "平台功能": 5
   },
   "categories_definition": {
     "模型使用": "模型选择、参数配置、使用方法等",
@@ -47,6 +46,23 @@
         "项目指导": 16.0
       },
       "confidence": 31.0
+    },
+    {
+      "filepath": "output\\markdown\\1858_AI模型社  通义Mobile-Agent-v3 多模态、多端GUI智能体.md",
+      "filename": "1858_AI模型社  通义Mobile-Agent-v3 多模态、多端GUI智能体.md",
+      "title": "AI模型社 | 通义Mobile-Agent-v3: 多模态、多端GUI智能体",
+      "article_id": "1858",
+      "author": "魔搭社区",
+      "date": "2025-09-17",
+      "url": "https://modelscope.cn/learn/1858",
+      "category": "模型使用",
+      "scores": {
+        "模型使用": 10.0,
+        "技术问题": 0.0,
+        "平台功能": 0.0,
+        "项目指导": 0.0
+      },
+      "confidence": 10.0
     },
     {
       "filepath": "output\\markdown\\1926_云栖大会上，魔搭社区和Datawhale联合发布！.md",
@@ -100,23 +116,6 @@
       "confidence": 7.0
     },
     {
-      "filepath": "output\\markdown\\2433_总奖金20万！智能 Agent 创新大赛等你挑战Agent技术天花板.md",
-      "filename": "2433_总奖金20万！智能 Agent 创新大赛等你挑战Agent技术天花板.md",
-      "title": "总奖金20万！智能 Agent 创新大赛等你挑战Agent技术天花板",
-      "article_id": "2433",
-      "author": "魔搭社区",
-      "date": "2025-10-30",
-      "url": "https://modelscope.cn/learn/2433",
-      "category": "平台功能",
-      "scores": {
-        "模型使用": 5.0,
-        "技术问题": 1.0,
-        "平台功能": 6.0,
-        "项目指导": 4.0
-      },
-      "confidence": 6.0
-    },
-    {
       "filepath": "output\\markdown\\2555_招人啦！魔搭社区技术&开发者运营实习生招聘启动.md",
       "filename": "2555_招人啦！魔搭社区技术&开发者运营实习生招聘启动.md",
       "title": "招人啦！魔搭社区技术&开发者运营实习生招聘启动",
@@ -132,125 +131,6 @@
         "项目指导": 22.0
       },
       "confidence": 22.0
-    },
-    {
-      "filepath": "output\\markdown\\2752_01模型架构：可提示概念分割.md",
-      "filename": "2752_01模型架构：可提示概念分割.md",
-      "title": "01模型架构：可提示概念分割",
-      "article_id": "2752",
-      "author": "魔搭社区",
-      "date": "2025-11-21",
-      "url": "https://modelscope.cn/learn/2752",
-      "category": "技术问题",
-      "scores": {
-        "模型使用": 26.0,
-        "技术问题": 37.0,
-        "平台功能": 21.0,
-        "项目指导": 23.0
-      },
-      "confidence": 37.0
-    },
-    {
-      "filepath": "output\\markdown\\2802_生成视频亮点.md",
-      "filename": "2802_生成视频亮点.md",
-      "title": "生成视频亮点",
-      "article_id": "2802",
-      "author": "魔搭社区",
-      "date": "2025-11-24",
-      "url": "https://modelscope.cn/learn/2802",
-      "category": "模型使用",
-      "scores": {
-        "模型使用": 48.0,
-        "技术问题": 17.0,
-        "平台功能": 15.0,
-        "项目指导": 13.0
-      },
-      "confidence": 48.0
-    },
-    {
-      "filepath": "output\\markdown\\2804_01🌱 为何需要“自我进化”？.md",
-      "filename": "2804_01🌱 为何需要“自我进化”？.md",
-      "title": "01🌱 为何需要“自我进化”？",
-      "article_id": "2804",
-      "author": "魔搭社区",
-      "date": "2025-11-24",
-      "url": "https://modelscope.cn/learn/2804",
-      "category": "模型使用",
-      "scores": {
-        "模型使用": 36.0,
-        "技术问题": 36.0,
-        "平台功能": 18.0,
-        "项目指导": 16.0
-      },
-      "confidence": 36.0
-    },
-    {
-      "filepath": "output\\markdown\\2805_决赛入围名单来了！800位开发者用AI「小有可为」.md",
-      "filename": "2805_决赛入围名单来了！800位开发者用AI「小有可为」.md",
-      "title": "决赛入围名单来了！800位开发者用AI「小有可为」",
-      "article_id": "2805",
-      "author": "魔搭社区",
-      "date": "2025-11-24",
-      "url": "https://modelscope.cn/learn/2805",
-      "category": "平台功能",
-      "scores": {
-        "模型使用": 5.0,
-        "技术问题": 0.0,
-        "平台功能": 11.0,
-        "项目指导": 4.0
-      },
-      "confidence": 11.0
-    },
-    {
-      "filepath": "output\\markdown\\2807_魔搭社区模型速递（11.15-11.21）.md",
-      "filename": "2807_魔搭社区模型速递（11.15-11.21）.md",
-      "title": "魔搭社区模型速递（11.15-11.21）",
-      "article_id": "2807",
-      "author": "魔搭社区",
-      "date": "2025-11-24",
-      "url": "https://modelscope.cn/learn/2807",
-      "category": "模型使用",
-      "scores": {
-        "模型使用": 43.0,
-        "技术问题": 11.0,
-        "平台功能": 43.0,
-        "项目指导": 22.0
-      },
-      "confidence": 43.0
-    },
-    {
-      "filepath": "output\\markdown\\2826_🔥 从“文字墙”到“交互网页”，体验升级.md",
-      "filename": "2826_🔥 从“文字墙”到“交互网页”，体验升级.md",
-      "title": "🔥 从“文字墙”到“交互网页”，体验升级",
-      "article_id": "2826",
-      "author": "魔搭社区",
-      "date": "2025-11-25",
-      "url": "https://modelscope.cn/learn/2826",
-      "category": "平台功能",
-      "scores": {
-        "模型使用": 20.0,
-        "技术问题": 5.0,
-        "平台功能": 25.0,
-        "项目指导": 14.0
-      },
-      "confidence": 25.0
-    },
-    {
-      "filepath": "output\\markdown\\2832_一、竞赛核心信息.md",
-      "filename": "2832_一、竞赛核心信息.md",
-      "title": "一、竞赛核心信息",
-      "article_id": "2832",
-      "author": "魔搭社区",
-      "date": "2025-11-26",
-      "url": "https://modelscope.cn/learn/2832",
-      "category": "平台功能",
-      "scores": {
-        "模型使用": 12.0,
-        "技术问题": 14.0,
-        "平台功能": 33.0,
-        "项目指导": 26.0
-      },
-      "confidence": 33.0
     },
     {
       "filepath": "output\\markdown\\2841_和 AI 一起做个好玩的东西：给创造者的编程入门指南.md",
@@ -285,23 +165,6 @@
         "项目指导": 10.0
       },
       "confidence": 14.0
-    },
-    {
-      "filepath": "output\\markdown\\2845_混元OCR模型宣布开源，参数仅1B，多项核心能力SOTA.md",
-      "filename": "2845_混元OCR模型宣布开源，参数仅1B，多项核心能力SOTA.md",
-      "title": "混元OCR模型宣布开源，参数仅1B，多项核心能力SOTA",
-      "article_id": "2845",
-      "author": "魔搭社区",
-      "date": "2025-11-26",
-      "url": "https://modelscope.cn/learn/2845",
-      "category": "模型使用",
-      "scores": {
-        "模型使用": 26.0,
-        "技术问题": 2.0,
-        "平台功能": 18.0,
-        "项目指导": 6.0
-      },
-      "confidence": 26.0
     },
     {
       "filepath": "output\\markdown\\2862_11月22日魔搭社区开发者嘉年华全回顾.md",
@@ -370,23 +233,6 @@
         "项目指导": 11.0
       },
       "confidence": 47.0
-    },
-    {
-      "filepath": "output\\markdown\\2916_01模型推荐.md",
-      "filename": "2916_01模型推荐.md",
-      "title": "01模型推荐",
-      "article_id": "2916",
-      "author": "魔搭社区",
-      "date": "2025-12-01",
-      "url": "https://modelscope.cn/learn/2916",
-      "category": "模型使用",
-      "scores": {
-        "模型使用": 78.0,
-        "技术问题": 25.0,
-        "平台功能": 47.0,
-        "项目指导": 13.0
-      },
-      "confidence": 78.0
     },
     {
       "filepath": "output\\markdown\\2918_FLUX.2能干什么？.md",

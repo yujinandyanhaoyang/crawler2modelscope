@@ -27,6 +27,10 @@ from config import (
     OUTPUT_CSV,
 )
 
+# 翻页配置
+DEFAULT_MAX_PAGES = 10  # 默认最多爬取10页
+PAGE_URL_TEMPLATE = "https://modelscope.cn/learn?page={page}&sort=gmt_modified"
+
 
 class ModelScopeCrawler:
     """魔搭研习社爬虫类 - 使用 Playwright 处理动态页面"""
@@ -94,35 +98,110 @@ class ModelScopeCrawler:
             await asyncio.sleep(1.5)
             print(f"  📜 滚动加载 {i + 1}/{scroll_times}")
 
-    async def crawl_learn_page(self):
-        """爬取研习社页面"""
-        print(f"\n🌐 正在访问: {LEARN_URL}")
+    async def crawl_single_page(self, page_url, page_num=1, save_debug=False):
+        """
+        爬取单个页面的文章列表
         
-        await self.page.goto(LEARN_URL)
+        Args:
+            page_url: 页面URL
+            page_num: 页码
+            save_debug: 是否保存调试文件
+            
+        Returns:
+            list: 该页面的文章列表
+        """
+        print(f"\n🌐 正在访问第 {page_num} 页: {page_url}")
+        
+        await self.page.goto(page_url)
         await self.wait_for_content()
         
-        # 保存截图用于调试
-        os.makedirs(OUTPUT_DIR, exist_ok=True)
-        screenshot_path = os.path.join(OUTPUT_DIR, "page_screenshot.png")
-        await self.page.screenshot(path=screenshot_path, full_page=True)
-        print(f"📸 已保存页面截图: {screenshot_path}")
+        # 滚动加载更多内容（每页滚动2次即可）
+        await self.scroll_to_load_more(scroll_times=2)
         
-        # 滚动加载更多内容
-        await self.scroll_to_load_more(scroll_times=5)
+        # 保存调试文件（仅第一页）
+        if save_debug:
+            os.makedirs(OUTPUT_DIR, exist_ok=True)
+            screenshot_path = os.path.join(OUTPUT_DIR, "page_screenshot.png")
+            await self.page.screenshot(path=screenshot_path, full_page=True)
+            print(f"📸 已保存页面截图: {screenshot_path}")
+            
+            html_content = await self.page.content()
+            html_path = os.path.join(OUTPUT_DIR, "debug_page.html")
+            with open(html_path, "w", encoding="utf-8") as f:
+                f.write(html_content)
+            print(f"📄 已保存页面HTML: {html_path}")
         
         # 获取页面HTML
         html_content = await self.page.content()
-        
-        # 保存HTML用于调试
-        html_path = os.path.join(OUTPUT_DIR, "debug_page.html")
-        with open(html_path, "w", encoding="utf-8") as f:
-            f.write(html_content)
-        print(f"📄 已保存页面HTML: {html_path}")
         
         # 解析文章列表
         articles = await self.parse_articles(html_content)
         
         return articles
+
+    async def crawl_learn_page(self, max_pages=None):
+        """
+        爬取研习社多个页面
+        
+        Args:
+            max_pages: 最多爬取的页数（None表示使用默认值）
+            
+        Returns:
+            list: 所有页面的文章列表（已去重）
+        """
+        if max_pages is None:
+            max_pages = DEFAULT_MAX_PAGES
+        
+        all_articles = []
+        seen_urls = set()
+        
+        print(f"\n📚 开始爬取研习社文章列表（最多 {max_pages} 页）...")
+        
+        for page_num in range(1, max_pages + 1):
+            # 构建页面URL
+            if page_num == 1:
+                page_url = LEARN_URL
+            else:
+                page_url = PAGE_URL_TEMPLATE.format(page=page_num)
+            
+            # 爬取该页面
+            try:
+                page_articles = await self.crawl_single_page(
+                    page_url, 
+                    page_num=page_num,
+                    save_debug=(page_num == 1)  # 仅第一页保存调试文件
+                )
+                
+                if not page_articles:
+                    print(f"  ⚠️ 第 {page_num} 页没有获取到文章，停止翻页")
+                    break
+                
+                # 去重并添加到总列表
+                new_count = 0
+                for article in page_articles:
+                    url = article.get('url', '')
+                    if url and url not in seen_urls:
+                        seen_urls.add(url)
+                        all_articles.append(article)
+                        new_count += 1
+                
+                print(f"  ✅ 第 {page_num} 页: 获取 {len(page_articles)} 篇，新增 {new_count} 篇")
+                
+                # 如果该页没有新文章，说明可能已经到末尾
+                if new_count == 0:
+                    print(f"  ⚠️ 第 {page_num} 页没有新文章，停止翻页")
+                    break
+                
+                # 页面间延迟
+                if page_num < max_pages:
+                    await asyncio.sleep(REQUEST_DELAY)
+                    
+            except Exception as e:
+                print(f"  ❌ 爬取第 {page_num} 页失败: {e}")
+                break
+        
+        print(f"\n✅ 翻页爬取完成，共获取 {len(all_articles)} 篇文章")
+        return all_articles
 
     async def parse_articles(self, html_content):
         """解析文章列表"""
@@ -288,17 +367,30 @@ class ModelScopeCrawler:
             print(f"  ❌ 获取文章详情失败: {e}")
             return None
 
-    async def crawl_all_articles(self, fetch_details=False, max_articles=None):
-        """爬取所有文章"""
+    async def crawl_all_articles(self, fetch_details=False, max_articles=None, max_pages=None):
+        """
+        爬取所有文章
+        
+        Args:
+            fetch_details: 是否获取文章详情
+            max_articles: 最大文章数量限制
+            max_pages: 最多爬取的页数
+        """
         print("=" * 60)
-        print("🚀 魔搭研习社爬虫 - Playwright版本")
+        print("🚀 魔搭研习社爬虫 - Playwright版本（支持翻页）")
         print("=" * 60)
         
         try:
             await self.init_browser()
             
-            # 爬取文章列表
-            self.articles = await self.crawl_learn_page()
+            # 根据 max_articles 估算需要爬取的页数
+            # 假设每页约20篇文章
+            if max_pages is None and max_articles:
+                estimated_pages = (max_articles // 20) + 2  # 多爬2页确保够数
+                max_pages = min(estimated_pages, DEFAULT_MAX_PAGES)
+            
+            # 爬取文章列表（支持翻页）
+            self.articles = await self.crawl_learn_page(max_pages=max_pages)
             
             if max_articles:
                 self.articles = self.articles[:max_articles]

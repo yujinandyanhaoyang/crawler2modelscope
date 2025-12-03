@@ -1,25 +1,61 @@
 ﻿title,url,source
 司南评测,https://modelscope.cn/studios/opencompass/CompassArena/summary?fullScreen=1,link_parse
-"一站式学习指南：解锁研习社课程体系魔搭社区编辑部3,2041",https://modelscope.cn/learn/2844,link_parse
-"AIGC多模态生成：从实践到原理（附：从0手搓一个AI互动剧情小游戏）魔搭社区编辑部64,43754",https://modelscope.cn/learn/1582,link_parse
-"LET数据集来魔搭了！开源首批超60,000分钟全尺寸人形机器人真机数据乐聚机器人5352",https://modelscope.cn/learn/2865,link_parse
-邀请函｜一场属于Vibe Coding的新创业者们的全景大会魔搭社区编辑部5992,https://modelscope.cn/learn/2879,link_parse
-"招人啦！魔搭社区技术&开发者运营实习生招聘启动魔搭社区编辑部1,7613",https://modelscope.cn/learn/2555,link_parse
+"一站式学习指南：解锁研习社课程体系魔搭社区编辑部3,2171",https://modelscope.cn/learn/2844,link_parse
+"AIGC多模态生成：从实践到原理（附：从0手搓一个AI互动剧情小游戏）魔搭社区编辑部64,46054",https://modelscope.cn/learn/1582,link_parse
+"LET数据集来魔搭了！开源首批超60,000分钟全尺寸人形机器人真机数据乐聚机器人5422",https://modelscope.cn/learn/2865,link_parse
+邀请函｜一场属于Vibe Coding的新创业者们的全景大会魔搭社区编辑部6102,https://modelscope.cn/learn/2879,link_parse
+"招人啦！魔搭社区技术&开发者运营实习生招聘启动魔搭社区编辑部1,7673",https://modelscope.cn/learn/2555,link_parse
 魔搭平台免费资源list一文介绍魔搭平台上好用的、免费的资源魔搭社区编辑部2025.10.308.5K20,https://modelscope.cn/learn/1409,link_parse
-DeepSeek V3.2 正式版：强化 Agent 能力，融入思考推理DeepSeek同时发布两个正式版模型：DeepSeek-V3.2 和 DeepSeek-V3.2-Speciale。官方网页端、App 和 API 均已更新为正式版 DeepSeek-V3.2，欢迎使用。魔搭社区编辑部2025.12.02941,https://modelscope.cn/learn/2933,link_parse
+DeepSeek V3.2 正式版：强化 Agent 能力，融入思考推理DeepSeek同时发布两个正式版模型：DeepSeek-V3.2 和 DeepSeek-V3.2-Speciale。官方网页端、App 和 API 均已更新为正式版 DeepSeek-V3.2，欢迎使用。魔搭社区编辑部2025.12.021061,https://modelscope.cn/learn/2933,link_parse
 全网寻！魔搭社区×小红书科技「模法师创造营」等你加入！玩转无限可能！等你成为下一个「模」法师魔搭社区编辑部2025.09.252.4K5,https://modelscope.cn/learn/1972,link_parse
-Z-Image：冲击体验上限的下一代图像生成模型来自通义实验室的 Z-Image（造相）模型 正式亮相，引发了业内广泛关注。它不仅在性能上直接对标国际一线模型，还在 速度、显存占用、中文能力、编辑体验 上表现出了惊人的能力。魔搭社区编辑部2025.12.01661,https://modelscope.cn/learn/2914,link_parse
-FLUX.2来啦：像变魔术一样编辑图像！魔搭AIGC专区免费体验！黑森林FLUX系列又开源了最新模型FLUX.2！这是一个拥有 320 亿参数的流匹配（flow matching）Transformer 模型，能够生成逼真的图像，并精确控制颜色、姿势和构图；它还可以同时参考多达 10 个源文件来编辑现有图像。魔搭社区编辑部2025.12.01461,https://modelscope.cn/learn/2918,link_parse
-11月22日魔搭社区开发者嘉年华全回顾11月22日，杭州AI开源生态大会暨“魔搭社区”（杭州）开发者中心启用活动在云谷中心成功举办。魔搭社区编辑部2025.11.267224,https://modelscope.cn/learn/2862,link_parse
+AI模型社AI模型社是魔搭ModelScope社区向广大开发者推广社区上精品开源模型的综合栏目，旨在帮助广大开发者更全面了解魔搭上的各类模型吸引下载使用，同时也面向模型贡献者提供一个展示自身的场，双向促进开源生态的活力。魔搭社区编辑部2025.11.073.9K1,https://modelscope.cn/learn/1858,link_parse
+Z-Image：冲击体验上限的下一代图像生成模型来自通义实验室的 Z-Image（造相）模型 正式亮相，引发了业内广泛关注。它不仅在性能上直接对标国际一线模型，还在 速度、显存占用、中文能力、编辑体验 上表现出了惊人的能力。魔搭社区编辑部2025.12.01751,https://modelscope.cn/learn/2914,link_parse
+FLUX.2来啦：像变魔术一样编辑图像！魔搭AIGC专区免费体验！黑森林FLUX系列又开源了最新模型FLUX.2！这是一个拥有 320 亿参数的流匹配（flow matching）Transformer 模型，能够生成逼真的图像，并精确控制颜色、姿势和构图；它还可以同时参考多达 10 个源文件来编辑现有图像。魔搭社区编辑部2025.12.01521,https://modelscope.cn/learn/2918,link_parse
+11月22日魔搭社区开发者嘉年华全回顾11月22日，杭州AI开源生态大会暨“魔搭社区”（杭州）开发者中心启用活动在云谷中心成功举办。魔搭社区编辑部2025.11.267264,https://modelscope.cn/learn/2862,link_parse
 动手学Agent应用开发Datawhale x ModelScope 打造的一套对开发者最有价值的Agent课程魔搭社区编辑部2025.10.2720.4K23,https://modelscope.cn/learn/1926,link_parse
 Vibe Coding 学习手册创造者的AI编程之旅。魔搭社区编辑部2025.11.263.5K8,https://modelscope.cn/learn/2841,link_parse
 总奖金20万元！AI+互动游戏挑战赛报名进行中「AI+互动游戏挑战赛」报名进行中！总奖金池20万元，单项目最高奖励 3 万元！魔搭社区编辑部2025.12.013.6K3,https://modelscope.cn/learn/2049,link_parse
-魔搭社区模型速递（11.23-11.29）🙋魔搭ModelScope本期社区进展来啦！魔搭社区编辑部2025.12.01511,https://modelscope.cn/learn/2916,link_parse
-决赛入围名单来了！800位开发者用AI「小有可为」近800位开发者，455份作品用开源精神，做有爱❤️的事，决赛入围名单已出！12月29日决赛路演现场，邀你共同见证魔搭社区编辑部2025.11.242590,https://modelscope.cn/learn/2805,link_parse
+魔搭社区模型速递（11.23-11.29）🙋魔搭ModelScope本期社区进展来啦！魔搭社区编辑部2025.12.01561,https://modelscope.cn/learn/2916,link_parse
+决赛入围名单来了！800位开发者用AI「小有可为」近800位开发者，455份作品用开源精神，做有爱❤️的事，决赛入围名单已出！12月29日决赛路演现场，邀你共同见证魔搭社区编辑部2025.11.242630,https://modelscope.cn/learn/2805,link_parse
 总奖金20万！智能 Agent 创新大赛等你挑战Agent技术天花板总奖金池20万，智能 Agent 创新大赛」报名进行中！btbr4032025.10.302.9K4,https://modelscope.cn/learn/2433,link_parse
-混元OCR模型宣布开源，参数仅1B，多项核心能力SOTA11月25日，腾讯混元推出全新开源模型 HunyuanOCR，参数仅为1B，依托于混元原生多模态架构打造，获得多项业界OCR应用榜单SOTA（最先进水平）成绩。魔搭社区编辑部2025.11.261870,https://modelscope.cn/learn/2845,link_parse
-AgentEvolver：让智能体系统学会「自我进化」AI加速发展的当下，智能体已成为强大的执行者，能够与环境交互、调用工具。但它们距离成为真正的学习者——能够持续成长与自我迭代的智能体——仍有一步之遥。AgentEvolver 正是为迈出这关键一步而设计的自进化系统。它将「自我任务生成、自我经验导航、自我反思归因」三大支柱融于一身，系统性地解决了Agent RL训练中的任务稀缺、探索低效和学习信号模糊等关键难题。魔搭社区编辑部2025.11.242950,https://modelscope.cn/learn/2804,link_parse
-腾讯混元 HunyuanVideo 1.5 开源！腾讯混元大模型团队正式开源HunyuanVideo 1.5，一款基于 Diffusion Transformer（DiT）架构、参数为8.3B的轻量级视频生成模型，支持生成5-10秒的高清视频。魔搭社区编辑部2025.11.242291,https://modelscope.cn/learn/2802,link_parse
-魔搭社区模型速递（11.15-11.21）🙋魔搭ModelScope本期社区进展来啦！魔搭社区编辑部2025.11.24960,https://modelscope.cn/learn/2807,link_parse
-新的LLM交互模式！大模型终于能自己生成交互式 UI 了Generative UI 的出现，再次验证了一个趋势：  未来的 AI 应用，不再是“内容 + 固定 UI”，而是“内容即 UI，UI 即应用”。魔搭社区编辑部2025.11.252430,https://modelscope.cn/learn/2826,link_parse
-Meta SAM3开源：让图像分割，听懂你的话Meta正式发布并开源新一代Segment Anything Model 3（SAM 3），一个用于图像和视频中可提示分割的统一基础模型，能够通过文本提示或点、框、掩码等视觉提示来检测、分割和跟踪目标。魔搭社区编辑部2025.11.215490,https://modelscope.cn/learn/2752,link_parse
+混元OCR模型宣布开源，参数仅1B，多项核心能力SOTA11月25日，腾讯混元推出全新开源模型 HunyuanOCR，参数仅为1B，依托于混元原生多模态架构打造，获得多项业界OCR应用榜单SOTA（最先进水平）成绩。魔搭社区编辑部2025.11.261900,https://modelscope.cn/learn/2845,link_parse
+AgentEvolver：让智能体系统学会「自我进化」AI加速发展的当下，智能体已成为强大的执行者，能够与环境交互、调用工具。但它们距离成为真正的学习者——能够持续成长与自我迭代的智能体——仍有一步之遥。AgentEvolver 正是为迈出这关键一步而设计的自进化系统。它将「自我任务生成、自我经验导航、自我反思归因」三大支柱融于一身，系统性地解决了Agent RL训练中的任务稀缺、探索低效和学习信号模糊等关键难题。魔搭社区编辑部2025.11.243000,https://modelscope.cn/learn/2804,link_parse
+腾讯混元 HunyuanVideo 1.5 开源！腾讯混元大模型团队正式开源HunyuanVideo 1.5，一款基于 Diffusion Transformer（DiT）架构、参数为8.3B的轻量级视频生成模型，支持生成5-10秒的高清视频。魔搭社区编辑部2025.11.242331,https://modelscope.cn/learn/2802,link_parse
+魔搭社区模型速递（11.15-11.21）🙋魔搭ModelScope本期社区进展来啦！魔搭社区编辑部2025.11.24990,https://modelscope.cn/learn/2807,link_parse
+新的LLM交互模式！大模型终于能自己生成交互式 UI 了Generative UI 的出现，再次验证了一个趋势：  未来的 AI 应用，不再是“内容 + 固定 UI”，而是“内容即 UI，UI 即应用”。魔搭社区编辑部2025.11.252460,https://modelscope.cn/learn/2826,link_parse
+Meta SAM3开源：让图像分割，听懂你的话Meta正式发布并开源新一代Segment Anything Model 3（SAM 3），一个用于图像和视频中可提示分割的统一基础模型，能够通过文本提示或点、框、掩码等视觉提示来检测、分割和跟踪目标。魔搭社区编辑部2025.11.215530,https://modelscope.cn/learn/2752,link_parse
+更新！搭友征集令&搭友系列故事搭友征集令&搭友系列故事视频合集魔搭社区编辑部2025.11.1222.4K1,https://modelscope.cn/learn/1620,link_parse
+Agent Skills技术协议与开源实现大模型能力的不断提升，使得可与完整计算环境交互的通用智能体构建成为可能，实现在多个领域中完成复杂的任务。然而，随着这些智能体日益强大，我们也亟需更可组合、可扩展且可移植的方式来赋予它们特定领域的专业知识。魔搭社区编辑部2025.11.125371,https://modelscope.cn/learn/2558,link_parse
+圆桌：超级个体与AI 新物种当AI成为你的合作者，人类的边界在哪里魔搭社区编辑部2025.11.142670,https://modelscope.cn/learn/2599,link_parse
+码上生花：用API链接Qwen-Image系列及衍生LoRA生态模型ModelScope社区除了支持了Qwen-Image模型的开源首发，也在第一时间将Qwen-Image系列模型的生图，以及微调训练等能力，上线到了平台的AIGC专区魔搭社区编辑部2025.11.193431,https://modelscope.cn/learn/2577,link_parse
+仅3B激活参数，更强的多模态理解与推理能力，百度文心 ERNIE-4.5-VL-28B-A3B-Thinking正式开源！百度文心多模态思考模型ERNIE-4.5-VL-28B-A3B-Thinking正式开源。魔搭社区编辑部2025.11.121490,https://modelscope.cn/learn/2559,link_parse
+魔搭社区 | GLM Coding Plan 特供版全新上线今天，魔搭社区正式携手智谱，为大家带来独家推出的 「GLM Coding Plan · 特供版」优惠包月套餐，在新人首购 5 折基础上，再叠加额外 8 折。魔搭社区编辑部2025.11.142210,https://modelscope.cn/learn/2600,link_parse
+美团 LongCat 团队发布全模态一站式评测基准UNO-Bench：揭示单模态与全模态能力的组合规律美团LongCat团队提出了一套高质量、多样化的一站式全模态大模型评测基准——UNO-Bench。魔搭社区编辑部2025.11.14890,https://modelscope.cn/learn/2601,link_parse
+更新！魔搭社区产品月报（11月）本月的ModelScope月报，带着大家再回顾一下，过去一个月里开源模型社区里的进展。魔搭社区编辑部2025.11.19600,https://modelscope.cn/learn/2733,link_parse
+魔搭社区模型速递（11.8-11.15）🙋魔搭ModelScope本期社区进展来啦！魔搭社区编辑部2025.11.17700,https://modelscope.cn/learn/2669,link_parse
+腾讯混元&清华开源15M高质量多模态训练数据，全面开放MLLM迎来质变时刻腾讯混元团队与清华大学联手推出了Bee项目，以解决全开源多模态大模型（MLLM）在监督微调（SFT）阶段的“数据质量鸿沟”。魔搭社区编辑部2025.11.17700,https://modelscope.cn/learn/2671,link_parse
+MemOS 正式上线魔搭社区 MCP 广场，让你的智能体拥有「长期记忆」上周，MemOS 已正式上线魔搭社区 MCP 广场，成为支持标准化记忆读写接口的核心基础组件，短短一周时间，MemOS 的调用量已超过 14.9k+魔搭社区编辑部2025.11.201470,https://modelscope.cn/learn/2740,link_parse
+DeepSeek-V3.2-Exp重要修复！查看已更新并优化后的版本魔搭社区编辑部2025.11.192210,https://modelscope.cn/learn/2730,link_parse
+研习社首届征文赛：精选获奖作品从踩坑到突破，从第一行代码到完整项目，每一段探索都值得记录。魔搭社区编辑部2025.10.31169.9K37,https://modelscope.cn/learn/2454,link_parse
+ChatPPT+魔搭社区：MCP 2.0全面升级！ChatPPT联合魔搭ModelScope，正式发布ChatPPT MCP2.0，即云端智能体服务版魔搭社区编辑部2025.11.071790,https://modelscope.cn/learn/2528,link_parse
+基于昇腾NPU的Qwen3量化因子代码生成微调实战本文聚焦Qwen3模型在昇腾NPU上进行的量化微调实战魔搭社区编辑部2025.11.063600,https://modelscope.cn/learn/2517,link_parse
+阶跃星辰发布首个开源 LLM 级音频编辑大模型 Step-Audio-EditX近期，阶跃星辰发布了全球首个开源 LLM 级音频编辑大模型 —— Step-Audio-EditX。魔搭社区编辑部2025.11.111100,https://modelscope.cn/learn/2551,link_parse
+超长序列并行之Ulysses + Ring-Attention技术原理与实现超长序列的训练一直在大模型训练中是一个重要的方向。在实际推理过程中，尤其是Agent链路中，模型对长序列、复杂场景的泛化性代表着模型在实际应用时的可信度。魔搭社区编辑部2025.11.051101,https://modelscope.cn/learn/2497,link_parse
+英特尔发布AI Assistant Builder 2.2，助力端侧AI创新英特尔携手魔搭社区、通义实验室、ChatPPT必优科技共同揭幕了新平台的发布，为推动AI生态的深度融合与创新提供了新选择。魔搭社区编辑部2025.11.11630,https://modelscope.cn/learn/2549,link_parse
+LongCat-Flash-Omni 正式发布并开源：开启全模态实时交互时代LongCat-Flash 系列再升级，正式发布全新家族成员——LongCat-Flash-Omni。魔搭社区编辑部2025.11.032670,https://modelscope.cn/learn/2470,link_parse
+Soul App联合西工大和上交大开源语音合成模型SoulX-Podcast，已登顶Hugging Face TTS趋势榜！近日，Soul App AI团队（Soul AI Lab）联合西北工业大学ASLP@NPU团队和上海交通大学X-LANCE Lab正式开源语音播客生成模型SoulX-Podcast。魔搭社区编辑部2025.11.033500,https://modelscope.cn/learn/2468,link_parse
+AI产品榜·应用榜2025.10AI产品榜 2025年10月榜魔搭社区编辑部2025.11.033580,https://modelscope.cn/learn/2475,link_parse
+MiniMax-M2 发布！10B激活，专为高效编码与Agent工作流而生Minimax正式发布并开源 MiniMax-M2，一款专为Max级编码与智能体打造的模型。魔搭社区编辑部2025.10.295180,https://modelscope.cn/learn/2420,link_parse
+0成本投毒之后，我污染了全网AI替我说谎关于黑帽 GEO 及 GEO 行业发展现状和品牌营销的未来趋势魔搭社区编辑部2025.11.031971,https://modelscope.cn/learn/2471,link_parse
+仅100多元，他给视障人群装上AI“眼睛”一场关于“AI能否真正帮助视障群体”的校验魔搭社区编辑部2025.10.275971,https://modelscope.cn/learn/2393,link_parse
+全新框架 Glyph 开源：用视觉理解文本，3–4 倍上下文压缩，近 5 倍推理提速！低成本、高效率、不依赖更大显存——这或许是你一直在等的长上下文新思路。魔搭社区编辑部2025.10.292570,https://modelscope.cn/learn/2421,link_parse
+LongCat-Video 视频生成模型正式发布，探索世界模型的第一步美团 LongCat 团队正式发布 LongCat-Video 视频生成模型魔搭社区编辑部2025.10.271990,https://modelscope.cn/learn/2399,link_parse
+「超级开发个体」在诞生：一份白皮书带你理解AI时代开发者魔搭社区联合知乎发布首份聚焦AI时代开发者的重磅报告——《THE NEXT WAVE：AI时代开发者生态白皮书》魔搭社区编辑部2025.10.272030,https://modelscope.cn/learn/2398,link_parse
+赛事福利升级：AI+系列比赛报名即得20小时GPU，提交作品再领50小时！即日起，参与AI+系列赛事的开发者可解锁双重GPU算力激励！魔搭社区编辑部2025.10.171.0K2,https://modelscope.cn/learn/2050,link_parse
+腾讯混元世界模型1.1开源：支持多视图及视频输入，单卡部署，秒级生成混元世界模型1.1版本（WorldMirror）正式发布并开源，新增支持多视图及视频输入，单卡即可部署，秒级创造3D世界。魔搭社区编辑部2025.10.244120,https://modelscope.cn/learn/2355,link_parse
+Qwen3-VL新成员来啦！更适合开发者体质今天，通义千问团队一口气推出 2B 与 32B 两款全新 Dense 模型，从轻量实验到高能推理，全面覆盖开发者在视觉理解场景中的各种“体质”需求。魔搭社区编辑部2025.10.247240,https://modelscope.cn/learn/2362,link_parse
+一张图能装下“千言万语”？DeepSeek-OCR 用视觉压缩长文本，效率提升10倍！DeepSeek 最新开源发布的 DeepSeek-OCR 模型，不仅在 OCR（光学字符识别）任务上达到 SOTA，更提出了一种全新的范式：“上下文光学压缩”（Contexts Optical Compression）。魔搭社区编辑部2025.10.226172,https://modelscope.cn/learn/2159,link_parse
+万字长文深度解析最新Deep Research技术：前沿架构、核心技术与未来展望本文将回答什么：1、Deep Research / Deep Search 的定义和能力边界是什么？2、Deep Research 的核心技术架构是什么？经历了什么样的快速迭代？3、主流方法的架构与设计有什么特点与共性？我们可以得到什么样的 Insight？魔搭社区编辑部2025.10.219850,https://modelscope.cn/learn/2107,link_parse
+百度PaddleOCR-VL多模态文档解析方案开源发布，0.9B参数问鼎SOTA百度正式开源发布了新一代多模态文档解析模型方案PaddleOCR-VL！魔搭社区编辑部2025.10.203541,https://modelscope.cn/learn/2078,link_parse
+Face-to-Photo 模型开源！联名麦橘MERJIC，遇见另一个你！魔搭DiffSynth-Studio团队携手知名创作者麦橘MERJIC，正式开源全新 AI 图像生成模型——Face-to-Photo！魔搭社区编辑部2025.10.173310,https://modelscope.cn/learn/2066,link_parse
+具身智能：AI的物理觉醒从理论到实践：直播回放及深度文章魔搭社区编辑部2025.09.095.0K4,https://modelscope.cn/learn/1669,link_parse
